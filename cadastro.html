@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - A Távola Gamer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo">
+    <div class="logo-nome">
+      <img src="https://i.imgur.com/N5kXIdj.png" alt="Logo A Távola Gamer">
+      <h1>A Távola Gamer</h1>
+    </div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro.html">Login/Cadastro</a>
+    </nav>
+    <button id="accessibility-toggle">
+        <i class="fas fa-universal-access"></i>
+    </button>
+  </header>
+
+  <div class="container">
+    <main style="max-width: 600px; margin: auto;">
+      <div class="postagem form-container">
+        <h2>Criar sua Conta</h2>
+        <p>Crie seu perfil para começar a postar no nosso fórum!</p>
+        
+        <form id="registration-form">
+          <div class="form-group">
+            <label for="username">Nome de Usuário</label>
+            <input type="text" id="username" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group">
+            <label for="password">Senha</label>
+            <input type="password" id="password" required>
+          </div>
+          <div class="form-group">
+            <label for="confirm-password">Repetir Senha</label>
+            <input type="password" id="confirm-password" required>
+          </div>
+
+          <p id="form-message"></p>
+
+          <button type="submit" class="btn-submit">Finalizar Cadastro</button>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <nav>
+      <a href="sobre.html">Sobre a Távola</a>
+    </nav>
+    <p>A Távola Gamer © 2025</p>
+  </footer>
+
+  <div id="accessibility-menu" class="accessibility-menu">
+      <div class="accessibility-content">
+          <button class="close-btn">&times;</button>
+          <h2>Acessibilidade</h2>
+          <div class="accessibility-option">
+              <button id="theme-toggle-menu" class="btn-acessibilidade">Trocar Tema</button>
+          </div>
+      </div>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
